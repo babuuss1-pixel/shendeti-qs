@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diabeti Tipi 2</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Diabeti Tipi 2</h1>
+<button onclick="toggleMode()">🌙</button>
+</header>
+
+<nav>
+<a href="index.html">Kryefaqja</a>
+<a href="hipertensioni.html">Hipertensioni</a>
+<a href="hemorragjia.html">Hemorragjia</a>
+</nav>
+
+<section>
+<div class="container">
+
+<div class="card">
+<h2>Përshkrimi</h2>
+<p>
+Mbi 400 milionë persona në botë kanë diabet.
+90% e rasteve janë Tipi 2.
+</p>
+</div>
+
+<div class="card">
+<h2>Statistika Vizuale</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<div class="card">
+<h2>Parandalimi</h2>
+<p>
+Dietë e shëndetshme, aktivitet fizik dhe kontroll i glukozës.
+</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+Projekt Shëndeti 2026
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+new Chart(document.getElementById("chart"),{
+type:"pie",
+data:{
+labels:["Tipi 2","Tipi 1"],
+datasets:[{
+data:[90,10],
+backgroundColor:["#ff7b54","#764ba2"]
+}]
+}
+});
+</script>
+
+</body>
+</html>
